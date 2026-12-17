@@ -126,7 +126,7 @@ lazy val cpauth = (project in file("."))
 			fetchIdpList
 		).value,
 		cpDeployPlaybook := "core.yml",
-		cpDeployPermittedInventories := Some(Seq("staging", "production")),
+		cpDeployPermittedInventories := Some(Seq("icos-staging", "sites-staging", "cities-staging", "production", "sites")),
 		cpDeployInfraBranch := "master",
 
 		fetchIdpList := {
