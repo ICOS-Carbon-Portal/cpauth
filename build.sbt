@@ -45,7 +45,7 @@ lazy val cpauthCore = project
 	.enablePlugins(SbtTwirl)
 	.settings(
 		name := "cpauth-core",
-		version := "0.10.1",
+		version := "0.11.0",
 		libraryDependencies ++= Seq(
 			"io.spray"              %% "spray-json"         % "1.3.6",
 			"com.typesafe"           % "config"             % "1.4.2",
@@ -62,7 +62,7 @@ lazy val viewsCore = (project in file("viewsCore"))
 	.enablePlugins(SbtTwirl)
 	.settings(
 		name := "views-core",
-		version := "0.8.7",
+		version := "0.9.0",
 	)
 
 val akkaVersion = "2.6.19"
