@@ -1,4 +1,4 @@
-val defaultScala = "3.3.4"
+val defaultScala = "3.3.6"
 
 val defaultScalacOptions = Seq(
 	"-Xtarget:21",
